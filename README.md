@@ -8,5 +8,6 @@ no questions. A tampered or substituted file here is rejected by that signature 
 needs to be trusted or kept secret.
 
 ## Releasing a new version
-Build + sign with `build_release.sh` (or `Bootstrap`'s own publish step) in the main project, then overwrite the
-three files under `publish/<platform>/` here with the new build's output and push - that's the whole release.
+Build + sign with the scripts in `../preoff_agent/build/` (they write straight into `publish/<platform>/` here and never
+commit or push), then review the three changed files per platform in VS Code and push - that's the whole release.
+The employee is asked for their work e-mail only once, on first run; updates reuse the stored identity silently.
